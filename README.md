@@ -1,5 +1,7 @@
 # Empresario
 
+**Source:** [github.com/Mystery-Revealed/empresario](https://github.com/Mystery-Revealed/empresario) — not yet deployed to Render.
+
 A solo, class-wide Texas History management game for **Unit 3 — the Mexican National Era**.
 Everyone in the class plays **Stephen F. Austin**, the "great in-betweener," from **1821 to 1835**.
 
@@ -34,8 +36,8 @@ npm test             # server test suite (content bank, balance, lifecycle, sens
 
 ## Deploy (Render) & embed (Wix)
 
-- Push this folder to its own GitHub repo (lowercase, hyphenated: `empresario`).
-- Render → New Web Service from the repo. `render.yaml` is included: `buildCommand: npm install && npm run build`, `startCommand: node server/src/index.js`. Render sets `PORT`.
+- Already pushed to [github.com/Mystery-Revealed/empresario](https://github.com/Mystery-Revealed/empresario) (`master`). **Render deploy is still pending.**
+- Render → New Blueprint Instance → connect the repo above. `render.yaml` is included: `buildCommand: npm install && npm run build`, `startCommand: node server/src/index.js`. Render sets `PORT`.
 - In Wix: **Add → Embed Code → Embed a Site**, paste the Render HTTPS URL (~1000×720). Put the `#teacher` route on a **password-protected** Wix page; the in-app 4-digit PIN is a second layer.
 
 ## Layout
